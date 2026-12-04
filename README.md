@@ -16,7 +16,6 @@ The main objective is to implement numerical methods in MATLAB, perform symbolic
 ## Project Structure
 
 - **Code/** – MATLAB source codes for computing the weighted Caputo fractional derivatives of sine and cosine functions.
-- **Results/** – Numerical results and calculation reports.
 - **Symbolic/** – Symbolic computations and Maple worksheets.
 - **LaTeX files** – Mathematical formulations, derivations, and project documentation.
 
